@@ -1,0 +1,12 @@
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+
+python3 ./yolov5/train.py \
+  --img 640 \
+  --batch 8 \
+  --epochs 100 \
+  --data LP_detection.yaml \
+  --weights ./model/LP_detector.pt \
+  --name LP_detector
+
